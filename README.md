@@ -24,7 +24,7 @@ O **Jokenpo Mobile** é um app educacional voltado para o aprendizado de:
 | IDE | Android Studio |
 | Linguagem | Java |
 | Layouts | XML |
-| Versão mínima Android | API 21 (Android 5.0 Lollipop) |
+| Versão mínima Android | API 26 (Android 8.0 Oreo) |
 | Estrutura de UI | ConstraintLayout / LinearLayout |
 | Recursos gráficos | Drawable Resources |
 
@@ -142,23 +142,12 @@ public void reiniciarJogo() {
 
 ---
 
-## 📸 Demonstração (sugestão)
-
-Adicione aqui prints ou GIFs mostrando o funcionamento do app:
-
-```
-📷 Screenshot 1 – Tela inicial
-📷 Screenshot 2 – Jogada e resultado
-```
-
----
-
 ## 👩‍💻 Autor / Equipe
 
-**Nome:** *[Seu nome ou nome da equipe]*  
-**Instituição:** *[Ex: Curso Técnico em Informática – Escola X]*  
+**Nome:** *Ian Franco*  
+**Instituição:** *Sâo Lucas- Curso Técnico em Informática*  
 **Disciplina:** *Desenvolvimento Mobile Android*  
-**Professor:** *[Nome do instrutor]*  
+**Professor:** *Jeferson Leon*  
 
 ---
 
